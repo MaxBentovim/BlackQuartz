@@ -1,0 +1,26 @@
+BLACK QUARTZ: THIRD-PARTY NOTICES
+
+1. The code in this repository is under the MIT License (see LICENSE). predict.py and the
+   scripts in training/ are adapted from Wizard Boxer, Copyright (c) 2026 Benjamin Recht,
+   MIT License: https://github.com/benjamin-recht/wizard-boxer
+
+2. The model file, black-quartz-v1.safetensors, is under the Apache License, Version 2.0
+   (see LICENSE-MODEL). It is a derivative of two earlier models:
+
+   - ModernBERT-base, by Answer.AI and LightOn, Apache License, Version 2.0:
+     https://huggingface.co/answerdotai/ModernBERT-base
+   - v3_r1_ft.safetensors from Wizard Boxer v0.3.1, by Benjamin Recht, a fine-tune of
+     ModernBERT-base: https://github.com/benjamin-recht/wizard-boxer/releases/tag/v0.3.1
+     Recht's changes to ModernBERT-base, from his NOTICE: all 22 transformer layers were
+     fine-tuned with binary cross-entropy, PDF and whitespace normalization, symmetric
+     scholarly and PDF augmentation, and hard-negative mining on human text from before
+     November 2022 and text written by open-weights models.
+
+   Changes made here: all layers were trained further on a wider mix of human and AI
+   writing, in two runs, and the cutoffs were set again. CHANGES.md gives the details.
+
+3. The files config.json, tokenizer.json, tokenizer_config.json and special_tokens_map.json
+   in model/ are copied unchanged from ModernBERT-base, Apache License, Version 2.0.
+
+If you pass on the model or anything built from it, please keep this notice, as section 4 of
+the Apache License asks.

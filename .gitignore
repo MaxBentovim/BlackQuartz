@@ -1,0 +1,5 @@
+# The model is attached to the GitHub release, because GitHub doesn't allow files over 100 MB in a repository.
+*.safetensors
+__pycache__/
+.venv/
+.DS_Store

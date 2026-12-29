@@ -1,0 +1,19 @@
+{
+  "name": "Wizard Boxer",
+  "version": "0.3.1",
+  "file": "v3_r1_ft.safetensors",
+  "url": "https://github.com/benjamin-recht/wizard-boxer/releases/download/v0.3.1/v3_r1_ft.safetensors",
+  "bytes": 298044306,
+  "sha256": "d742099349c81376f05446a8c0166256f52ec8e96ebdc3188cb351959a38d17c",
+  "license": "Apache-2.0",
+  "built_from": "answerdotai/ModernBERT-base, by Benjamin Recht",
+  "default_cutoff": "1-in-1000",
+  "cutoffs": {
+    "1-in-1000": 0.8739058375358582,
+    "1-in-10000": 0.9990944862365723
+  },
+  "check": {
+    "text": "Starting a vegetable garden can feel overwhelming at first, but it doesn't have to be. The key is to begin small and build your confidence over time. Choose a spot that gets at least six hours of sunlight a day, since most vegetables need plenty of light to thrive. If your soil is heavy clay or very sandy, consider using Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal. Now we are engaged in a great civil war, testing whether that nation, or any nation so conceived and so dedicated, can long endure. We are met on a great",
+    "logit": 2.6439
+  }
+}

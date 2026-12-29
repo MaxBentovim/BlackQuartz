@@ -1,0 +1,18 @@
+kind,test,texts,wizard_boxer_default,wizard_boxer_strict,black_quartz_1_in_1000,black_quartz_default,black_quartz_1_in_10000
+AI writing,"Everyday replies, 2025 chatbots (LMArena)",1416,1145,964,1306,1229,1209
+AI writing,"Everyday replies, ChatGPT, 2023-24 (WildChat)",2385,1420,965,2148,2008,1981
+AI writing,"Everyday replies, both sets: under 100 words",600,270,158,435,371,355
+AI writing,"Everyday replies, both sets: 100 to 199 words",823,490,354,733,666,651
+AI writing,"Everyday replies, both sets: 200 words or more",2378,1805,1417,2286,2200,2184
+AI writing,"Everyday replies, both sets: letters and emails",509,312,216,484,454,447
+AI writing,Four chatbots that neither model trained on (Recht),977,961,949,950,940,936
+AI writing,AI text written from scratch (Recht's development set),3653,3622,3591,3595,3564,3554
+AI writing,Human text polished by AI (Recht's development set),489,337,276,312,276,267
+AI writing,Polished texts by Claude (ritesh),15,14,12,11,8,8
+AI writing,Casual texts by Claude (ritesh),13,2,1,0,0,0
+Human writing,"Recht's holdout, 12 kinds of writing",26672,11,2,21,6,5
+Human writing,Essays by other students (part of the holdout row),686,0,0,1,0,0
+Human writing,Essays by English learners (Recht's holdout),586,0,0,0,0,0
+Human writing,First 60 words of holdout texts,20000,111,19,61,10,7
+Human writing,Enron emails,15000,16,2,9,2,2
+Human writing,Government documents,2178,18,3,4,1,1

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below, along with Wizard Boxer, which it is built from."
+title: "Black Quartz: an open AI-text detector that runs on your own computer"
+abstract: >-
+  Black Quartz checks English text for signs of AI writing. It is a further-trained version of the
+  neural model in Wizard Boxer v0.3.1 by Benjamin Recht, aimed at replies to everyday requests and at
+  fewer false alarms on human writing. The code, the model, the test results and the list of
+  training sources are public.
+authors:
+  - name: "Claude (Anthropic), as prompted by Max Bentovim"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/MaxBentovim/BlackQuartz"
+url: "https://github.com/MaxBentovim/BlackQuartz"
+keywords:
+  - AI-text detection
+  - ModernBERT
+  - Wizard Boxer
+references:
+  - type: software
+    title: "Wizard Boxer"
+    version: 0.3.1
+    authors:
+      - family-names: Recht
+        given-names: Benjamin
+    url: "https://github.com/benjamin-recht/wizard-boxer"
